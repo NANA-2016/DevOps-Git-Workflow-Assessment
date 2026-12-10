@@ -13,15 +13,43 @@ The purpose is to provide an accessible project that an instructor can review di
 ## Project Objectives
 
 - Initialise and manage a Git repository.
+- 
+<img width="1915" height="902" alt="a best practice repository" src="https://github.com/user-attachments/assets/9596dd67-b9d3-406f-aad4-8b4bceea0c6d" />
+
+<img width="751" height="205" alt="a createnew branch and switch to new branch" src="https://github.com/user-attachments/assets/ca2884a8-4c8f-4317-b144-6b187ab33bde" />
+
+  
 - Demonstrate commonly used Git commands.
 - Create feature branches and organise commits.
+<img width="751" height="205" alt="a createnew branch " src="https://github.com/user-attachments/assets/a179c019-e477-463a-adbf-4284616b698b" />
+
+- 
 - Push changes to GitHub and pull remote updates.
 - Open, review, approve and merge pull requests.
+
+- <img width="785" height="857" alt="a git add,commit,pull and push" src="https://github.com/user-attachments/assets/09859177-a230-4c65-9d51-3731fff75f86" />
+
+
+<img width="785" height="857" alt="a git add,commit,pull and push" src="https://github.com/user-attachments/assets/2756ab51-355d-4d07-88fb-b3ace49a58d6" />
+
 - Collaborate with another GitHub user.
+
+- <img width="852" height="806" alt="a adding 1" src="https://github.com/user-attachments/assets/9b68b24d-79cb-4e2b-bd3c-e0cf91c8ef83" />
+
 - Apply branch protection rules.
+- 
+- <img width="785" height="857" alt="a git add,commit,pull and push" src="https://github.com/user-attachments/assets/c4e926f9-9a8c-4966-8e55-c4788223788d" />
+
+<img width="785" height="857" alt="a git add,commit,pull and push" src="https://github.com/user-attachments/assets/557b36f2-9a60-4c12-b9ef-88568130b795" />
+
+
 - Understand and explain merge-conflict resolution.
+
+- 
 - Track tasks using GitHub Issues.
 - Create version tags and GitHub Releases.
+
+- 
 - Present screenshots of the completed workflow.
 
 ## Basic Git Commands
@@ -81,17 +109,29 @@ The standard resolution procedure is to identify the conflicting files with `git
 
 A documented resolution procedure is not proof that an actual merge conflict occurred.
 
+<img width="1600" height="932" alt="a merge done between contributor and owner" src="https://github.com/user-attachments/assets/57b7b530-336b-48ac-9253-381555961a90" />
+
+
 ## GitHub Issues and Branch Protection
 
 GitHub Issues are used to document tasks and track completion.
 
 Branch protection can require pull requests and approvals before changes are merged into `main`.
 
+<img width="762" height="212" alt="a new branch creation" src="https://github.com/user-attachments/assets/97e2e07f-baf7-45a3-9761-356716c78685" />
+
+
 ## Version Tags and Releases
 
 Version tags identify important project milestones.
 
 The release process involves creating a version tag, publishing a GitHub Release and describing the changes included.
+
+<img width="1020" height="897" alt="A GIT TAGS" src="https://github.com/user-attachments/assets/95d69446-ff4b-4b8e-add2-7959eb426c0b" />
+
+<img width="1907" height="962" alt="a project protection" src="https://github.com/user-attachments/assets/494c93c6-be7d-46a2-a234-613f5993ef3a" />
+
+
 
 ## Assessment Evidence
 
